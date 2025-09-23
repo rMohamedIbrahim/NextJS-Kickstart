@@ -1,4 +1,4 @@
-# NextJS Kickstart (Minimal)
+# NextJS Kickstart 
 
 This repository contains a minimal Next.js project configured to demonstrate Contentstack OAuth integration and basic Contentstack usage. It's trimmed to the essentials for a clean, production-ready starting point.
 Contents
